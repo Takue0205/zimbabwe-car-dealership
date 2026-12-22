@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Car details, photos, price and WhatsApp enquiry.">
+  <title>[DEALERSHIP NAME]</title>
+  <link rel="stylesheet" href="css/styles.css">
+  <script src="js/config.js" defer></script>
+  <script src="js/cars.js" defer></script>
+  <script src="js/site.js" defer></script>
+</head>
+<body data-page="car" data-page-title="Car details">
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html">
+        <span class="brand-mark" aria-hidden="true"></span>
+        <span>
+          <span data-site="name"></span>
+          <span class="brand-town" data-site="town"></span>
+        </span>
+      </a>
+      <nav class="site-nav" aria-label="Main menu">
+        <a href="index.html">Home</a>
+        <a href="cars.html" aria-current="page">Cars</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <nav class="breadcrumb" aria-label="Breadcrumb">
+      <a href="index.html">Home</a> &rsaquo; <a href="cars.html">Cars</a> &rsaquo; <span id="crumb-name">Car details</span>
+    </nav>
+
+    <!-- Populated from js/cars.js using the ?id= in the address bar -->
+    <div class="detail-layout" id="detail-root"></div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p><strong data-site="name"></strong> &middot; <span data-site="town"></span></p>
+      <p><a href="contact.html">Contact us</a> &middot; <span data-site="phone-display"></span></p>
+    </div>
+  </footer>
+
+</body>
+</html>

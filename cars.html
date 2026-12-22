@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Filter all cars for sale by make, price, year, fuel type and transmission.">
+  <title>[DEALERSHIP NAME]</title>
+  <link rel="stylesheet" href="css/styles.css">
+  <script src="js/config.js" defer></script>
+  <script src="js/cars.js" defer></script>
+  <script src="js/site.js" defer></script>
+</head>
+<body data-page="cars" data-page-title="Cars">
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html">
+        <span class="brand-mark" aria-hidden="true"></span>
+        <span>
+          <span data-site="name"></span>
+          <span class="brand-town" data-site="town"></span>
+        </span>
+      </a>
+      <nav class="site-nav" aria-label="Main menu">
+        <a href="index.html">Home</a>
+        <a href="cars.html" aria-current="page">Cars</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container">
+        <p class="eyebrow">Our stock</p>
+        <h1>All cars</h1>
+        <p class="lead">Narrow down the list, then tap a car for photos and full details.</p>
+      </div>
+    </section>
+
+    <!-- Filters: applied as soon as a value changes -->
+    <section class="section section--soft section--no-top">
+      <div class="container">
+        <form class="filters" id="car-filters">
+          <div class="filters-grid">
+            <div class="field">
+              <label for="f-make">Make</label>
+              <select id="f-make" name="make"></select>
+            </div>
+            <div class="field">
+              <label for="f-price">Price</label>
+              <select id="f-price" name="price"></select>
+            </div>
+            <div class="field">
+              <label for="f-year">Year</label>
+              <select id="f-year" name="year"></select>
+            </div>
+            <div class="field">
+              <label for="f-fuel">Fuel type</label>
+              <select id="f-fuel" name="fuel"></select>
+            </div>
+            <div class="field">
+              <label for="f-transmission">Transmission</label>
+              <select id="f-transmission" name="transmission"></select>
+            </div>
+            <div class="field">
+              <label for="f-body">Body type</label>
+              <select id="f-body" name="body"></select>
+            </div>
+          </div>
+          <div class="filters-head">
+            <span id="result-count" aria-live="polite"></span>
+            <button type="button" id="clear-filters">Clear filters</button>
+          </div>
+        </form>
+      </div>
+    </section>
+
+    <section class="section section--tight">
+      <div class="container">
+        <div class="car-grid" id="all-cars"></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p><strong data-site="name"></strong> &middot; <span data-site="town"></span></p>
+      <p><a href="contact.html">Contact us</a> &middot; <span data-site="phone-display"></span></p>
+    </div>
+  </footer>
+
+</body>
+</html>

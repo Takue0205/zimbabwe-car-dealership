@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Contact us by WhatsApp or phone, visit our showroom, or send a short enquiry.">
+  <title>[DEALERSHIP NAME]</title>
+  <link rel="stylesheet" href="css/styles.css">
+  <script src="js/config.js" defer></script>
+  <script src="js/cars.js" defer></script>
+  <script src="js/site.js" defer></script>
+</head>
+<body data-page="contact" data-page-title="Contact">
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html">
+        <span class="brand-mark" aria-hidden="true"></span>
+        <span>
+          <span data-site="name"></span>
+          <span class="brand-town" data-site="town"></span>
+        </span>
+      </a>
+      <nav class="site-nav" aria-label="Main menu">
+        <a href="index.html">Home</a>
+        <a href="cars.html">Cars</a>
+        <a href="contact.html" aria-current="page">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container">
+        <p class="eyebrow">Get in touch</p>
+        <h1>Contact us</h1>
+        <p class="lead">WhatsApp is the fastest way to reach us about a car.</p>
+      </div>
+    </section>
+
+    <section class="section section--soft section--no-top">
+      <div class="container contact-layout">
+        <!-- Contact details, hours and map -->
+        <div>
+          <h2 class="contact-subhead">Find us in <span data-site="town"></span></h2>
+          <ul class="contact-list">
+            <li>
+              <strong>WhatsApp</strong>
+              <span data-site="whatsapp-display"></span>
+            </li>
+            <li>
+              <strong>Phone</strong>
+              <a data-site="phone-link" href="#"><span data-site="phone-display"></span></a>
+            </li>
+            <li>
+              <strong>Address</strong>
+              <span data-site="address"></span>
+            </li>
+            <li>
+              <strong>Email</strong>
+              <span data-site="email"></span>
+            </li>
+          </ul>
+
+          <div class="contact-actions">
+            <a class="btn btn--primary btn--block" data-wa-general href="#">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.52 3.48A11.86 11.86 0 0 0 12.06 0C5.5 0 .16 5.34.16 11.9c0 2.1.55 4.15 1.6 5.96L0 24l6.3-1.65a11.87 11.87 0 0 0 5.76 1.47h.01c6.56 0 11.9-5.34 11.9-11.9a11.83 11.83 0 0 0-3.45-8.44ZM12.07 21.8h-.01a9.87 9.87 0 0 1-5.03-1.38l-.36-.21-3.74.98 1-3.64-.24-.37a9.86 9.86 0 0 1-1.51-5.28c0-5.46 4.44-9.9 9.9-9.9a9.84 9.84 0 0 1 7 2.9 9.83 9.83 0 0 1 2.9 7c0 5.46-4.44 9.9-9.9 9.9Zm5.43-7.41c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.17-.17.2-.35.22-.64.07-.3-.15-1.26-.46-2.4-1.48-.89-.79-1.49-1.77-1.66-2.07-.17-.3-.02-.46.13-.61.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.08-.15-.67-1.61-.92-2.2-.24-.58-.49-.5-.67-.51l-.57-.01c-.2 0-.52.07-.79.37-.27.3-1.04 1.02-1.04 2.48 0 1.46 1.06 2.88 1.21 3.08.15.2 2.1 3.2 5.08 4.49.71.31 1.26.49 1.69.63.71.23 1.36.2 1.87.12.57-.09 1.76-.72 2.01-1.42.25-.7.25-1.3.17-1.42-.07-.13-.27-.2-.57-.35Z"/></svg>
+              WhatsApp us
+            </a>
+            <a class="btn btn--outline btn--block" data-site="phone-link" href="#">Call us</a>
+          </div>
+
+          <h3 class="contact-label">Opening hours</h3>
+          <dl class="hours" data-hours></dl>
+
+          <h3 class="contact-label contact-label--spaced">Map</h3>
+          <!-- Replace DEALERSHIP.mapEmbedUrl in js/config.js to show a live map -->
+          <div class="map-box" id="map-box"></div>
+        </div>
+
+        <!-- Short enquiry form: sends the message via WhatsApp (no server needed) -->
+        <div>
+          <h2 class="contact-subhead">Send an enquiry</h2>
+          <p class="lead contact-intro">Tell us what you are looking for and we will get back to you.</p>
+          <form class="enquiry-form" id="enquiry-form">
+            <input type="hidden" id="enquiry-car" name="car">
+            <div class="field">
+              <label for="enquiry-name">Your name</label>
+              <input id="enquiry-name" name="name" type="text" autocomplete="name" required>
+            </div>
+            <div class="field">
+              <label for="enquiry-phone">Your phone / WhatsApp</label>
+              <input id="enquiry-phone" name="phone" type="tel" autocomplete="tel" required>
+            </div>
+            <div class="field">
+              <label for="enquiry-message">Message</label>
+              <textarea id="enquiry-message" name="message" placeholder="Which car are you interested in, or what are you looking for?" required></textarea>
+            </div>
+            <button class="btn btn--primary btn--block" type="submit">Send via WhatsApp</button>
+            <p class="form-note">Submitting opens WhatsApp with your message ready to send. No account or sign-up needed.</p>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p><strong data-site="name"></strong> &middot; <span data-site="town"></span></p>
+      <p><a href="contact.html">Contact us</a> &middot; <span data-site="phone-display"></span></p>
+    </div>
+  </footer>
+
+</body>
+</html>

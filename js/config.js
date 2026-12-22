@@ -4,8 +4,9 @@
  * reads from this one file.
  */
 const DEALERSHIP = {
-  // Brand and location (used in headers, titles, messages and map link)
-  name: "[DEALERSHIP NAME]",
+  // Brand and location (used in titles, WhatsApp messages, footer and map link)
+  // The header shows a styled "Drive" wordmark; change it there if you rebrand.
+  name: "Drive",
   town: "[TOWN]",
 
   // Phone shown to visitors and used for tel: links

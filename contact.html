@@ -3,8 +3,8 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Contact us by WhatsApp or phone, visit our showroom, or send a short enquiry.">
-  <title>[DEALERSHIP NAME]</title>
+  <meta name="description" content="Drive — contact us by WhatsApp or phone, visit our showroom, or send a short enquiry.">
+  <title>Drive</title>
   <link rel="stylesheet" href="css/styles.css">
   <script src="js/config.js" defer></script>
   <script src="js/cars.js" defer></script>
@@ -12,14 +12,11 @@
 </head>
 <body data-page="contact" data-page-title="Contact">
 
-  <header class="site-header">
+  <header class="site-header" id="site-header">
     <div class="container header-inner">
-      <a class="brand" href="index.html">
-        <span class="brand-mark" aria-hidden="true"></span>
-        <span>
-          <span data-site="name"></span>
-          <span class="brand-town" data-site="town"></span>
-        </span>
+      <a class="brand" href="index.html" aria-label="Drive — home">
+        <span class="brand-word" aria-hidden="true">Dr<span class="brand-i">i</span>ve</span>
+        <span class="brand-town" data-site="town"></span>
       </a>
       <nav class="site-nav" aria-label="Main menu">
         <a href="index.html">Home</a>
@@ -30,18 +27,18 @@
   </header>
 
   <main>
-    <section class="hero">
+    <section class="hero hero--page">
       <div class="container">
-        <p class="eyebrow">Get in touch</p>
-        <h1>Contact us</h1>
-        <p class="lead">WhatsApp is the fastest way to reach us about a car.</p>
+        <p class="eyebrow hero-anim" style="--d: 0.05s">Get in touch</p>
+        <h1 class="hero-anim" style="--d: 0.13s">Contact us</h1>
+        <p class="lead hero-anim" style="--d: 0.21s">WhatsApp is the fastest way to reach us about a car.</p>
       </div>
     </section>
 
     <section class="section section--soft section--no-top">
       <div class="container contact-layout">
         <!-- Contact details, hours and map -->
-        <div>
+        <div class="reveal">
           <h2 class="contact-subhead">Find us in <span data-site="town"></span></h2>
           <ul class="contact-list">
             <li>
@@ -79,7 +76,7 @@
         </div>
 
         <!-- Short enquiry form: sends the message via WhatsApp (no server needed) -->
-        <div>
+        <div class="reveal">
           <h2 class="contact-subhead">Send an enquiry</h2>
           <p class="lead contact-intro">Tell us what you are looking for and we will get back to you.</p>
           <form class="enquiry-form" id="enquiry-form">
@@ -96,7 +93,7 @@
               <label for="enquiry-message">Message</label>
               <textarea id="enquiry-message" name="message" placeholder="Which car are you interested in, or what are you looking for?" required></textarea>
             </div>
-            <button class="btn btn--primary btn--block" type="submit">Send via WhatsApp</button>
+            <button class="btn btn--primary btn--block" type="submit">Send via WhatsApp <span class="btn-arrow" aria-hidden="true">&rarr;</span></button>
             <p class="form-note">Submitting opens WhatsApp with your message ready to send. No account or sign-up needed.</p>
           </form>
         </div>
@@ -106,8 +103,8 @@
 
   <footer class="site-footer">
     <div class="container footer-inner">
-      <p><strong data-site="name"></strong> &middot; <span data-site="town"></span></p>
-      <p><a href="contact.html">Contact us</a> &middot; <span data-site="phone-display"></span></p>
+      <p><span class="footer-word">Dr<span class="brand-i">i</span>ve</span> <span class="footer-dot">&middot;</span> <span data-site="town"></span></p>
+      <p><a href="contact.html">Contact us</a> <span class="footer-dot">&middot;</span> <span data-site="phone-display"></span></p>
     </div>
   </footer>
 

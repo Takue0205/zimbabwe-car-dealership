@@ -3,8 +3,8 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Car details, photos, price and WhatsApp enquiry.">
-  <title>[DEALERSHIP NAME]</title>
+  <meta name="description" content="Drive — car details, photos, price and WhatsApp enquiry.">
+  <title>Drive</title>
   <link rel="stylesheet" href="css/styles.css">
   <script src="js/config.js" defer></script>
   <script src="js/cars.js" defer></script>
@@ -12,14 +12,11 @@
 </head>
 <body data-page="car" data-page-title="Car details">
 
-  <header class="site-header">
+  <header class="site-header" id="site-header">
     <div class="container header-inner">
-      <a class="brand" href="index.html">
-        <span class="brand-mark" aria-hidden="true"></span>
-        <span>
-          <span data-site="name"></span>
-          <span class="brand-town" data-site="town"></span>
-        </span>
+      <a class="brand" href="index.html" aria-label="Drive — home">
+        <span class="brand-word" aria-hidden="true">Dr<span class="brand-i">i</span>ve</span>
+        <span class="brand-town" data-site="town"></span>
       </a>
       <nav class="site-nav" aria-label="Main menu">
         <a href="index.html">Home</a>
@@ -30,7 +27,7 @@
   </header>
 
   <main class="container">
-    <nav class="breadcrumb" aria-label="Breadcrumb">
+    <nav class="breadcrumb hero-anim" style="--d: 0.04s" aria-label="Breadcrumb">
       <a href="index.html">Home</a> &rsaquo; <a href="cars.html">Cars</a> &rsaquo; <span id="crumb-name">Car details</span>
     </nav>
 
@@ -40,8 +37,8 @@
 
   <footer class="site-footer">
     <div class="container footer-inner">
-      <p><strong data-site="name"></strong> &middot; <span data-site="town"></span></p>
-      <p><a href="contact.html">Contact us</a> &middot; <span data-site="phone-display"></span></p>
+      <p><span class="footer-word">Dr<span class="brand-i">i</span>ve</span> <span class="footer-dot">&middot;</span> <span data-site="town"></span></p>
+      <p><a href="contact.html">Contact us</a> <span class="footer-dot">&middot;</span> <span data-site="phone-display"></span></p>
     </div>
   </footer>
 

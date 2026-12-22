@@ -1,4 +1,4 @@
-# [DEALERSHIP NAME] — static car dealership website
+# Drive — static car dealership website
 
 Four pages, plain HTML / CSS / JavaScript, no build step, no dependencies.
 
@@ -32,8 +32,10 @@ Four pages, plain HTML / CSS / JavaScript, no build step, no dependencies.
    - `photos` uses free Unsplash photo IDs (compressed on the fly via
      `w=480/800/1200&q=65`). To use your own photos, put local paths such as
      `"images/hilux-1.jpg"` in the `photos` array.
-4. Replace `[DEALERSHIP NAME]` in this README and in `<meta>` descriptions if
-   you wish (page `<title>` values are set automatically from `js/config.js`).
+4. The "Drive" wordmark in the header and footer uses a red slanted "i";
+   the dealership name used in titles, messages and the footer comes from
+   `DEALERSHIP.name` in `js/config.js`. Remaining `[...]` placeholders are
+   your town and contact details.
 
 ## Preview locally
 
@@ -51,4 +53,5 @@ Then visit `http://localhost:8000`. Upload the whole folder to any static host
 - The enquiry form and all car WhatsApp buttons open WhatsApp with the message
   pre-filled; no backend, login or online payment is needed.
 - Photos use `srcset`, `loading="lazy"` and `decoding="async"`, and there are no
-  web fonts or heavy animations, so the pages stay light on slow connections.
+  web fonts. Animations use CSS transform/opacity only, are short, and turn off
+  automatically when the device requests reduced motion.

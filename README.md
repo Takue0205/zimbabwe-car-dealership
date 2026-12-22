@@ -34,8 +34,8 @@ Four pages, plain HTML / CSS / JavaScript, no build step, no dependencies.
      `"images/hilux-1.jpg"` in the `photos` array.
 4. The "Drive" wordmark in the header and footer uses a red slanted "i";
    the dealership name used in titles, messages and the footer comes from
-   `DEALERSHIP.name` in `js/config.js`. Remaining `[...]` placeholders are
-   your town and contact details.
+   `DEALERSHIP.name` in `js/config.js` (town is set to Bulawayo). Remaining
+   `[...]` placeholders are your contact details and street address.
 
 ## Preview locally
 

@@ -7,7 +7,7 @@ const DEALERSHIP = {
   // Brand and location (used in titles, WhatsApp messages, footer and map link)
   // The header shows a styled "Drive" wordmark; change it there if you rebrand.
   name: "Drive",
-  town: "[TOWN]",
+  town: "Bulawayo",
 
   // Phone shown to visitors and used for tel: links
   phoneDisplay: "[PHONE NUMBER]",
@@ -20,7 +20,7 @@ const DEALERSHIP = {
   // and lets the visitor pick a chat. Once set, it opens a direct chat.
 
   email: "[EMAIL ADDRESS]",
-  address: "[STREET ADDRESS], [TOWN]",
+  address: "[STREET ADDRESS], Bulawayo",
 
   // Opening hours — short lines, shown on the Contact page
   hours: [
